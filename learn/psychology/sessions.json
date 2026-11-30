@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "title": "心理学馆",
   "template": [
     "小故事",
@@ -8,10 +8,10 @@
     "当代回响"
   ],
   "today": {
-    "date": "2026-11-23",
-    "text": "那点尴尬你记得一下午——不是全场都在盯，是那盏灯多半只在你心里亮着。",
-    "href": "piece-11-spotlight.html",
-    "source": "《只有你还记得》"
+    "date": "2026-11-30",
+    "text": "已经花出去的，不必再靠「继续」才能值回来——真正要问的，是从这一刻起，怎样更好。",
+    "href": "piece-12-sunkcost.html",
+    "source": "《再坐一会儿》"
   },
   "pieces": [
     {
@@ -199,6 +199,26 @@
         "Victoria Medvec",
         "Kenneth Savitsky",
         "David Elkind"
+      ],
+      "mins": 8
+    },
+    {
+      "id": "piece-12-sunkcost",
+      "file": "piece-12-sunkcost.html",
+      "title": "再坐一会儿",
+      "section": "生活里的心理",
+      "tags": [
+        "决策",
+        "沉没成本"
+      ],
+      "desc": "课买了、票出了，明明不对味还是坐着——不是你不会算账，是已经花出去的，常被当成现在还要再付的理由。",
+      "theory": "Hal Arkes & Catherine Blumer 沉没成本效应；Daniel Kahneman & Amos Tversky 前景理论轻触；Richard Thaler 心理账户轻触",
+      "figures": [
+        "Hal Arkes",
+        "Catherine Blumer",
+        "Daniel Kahneman",
+        "Amos Tversky",
+        "Richard Thaler"
       ],
       "mins": 8
     }
