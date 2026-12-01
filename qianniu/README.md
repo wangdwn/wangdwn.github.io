@@ -1,10 +1,10 @@
 # 牵牛花
 
-生活 · 随笔里的一篇分页图文。公开地址是 [https://wangdw.xyz/life/essays/qianniu/](https://wangdw.xyz/life/essays/qianniu/)。没有口令。
+生活 · 随笔里的一篇分页图文。公开地址是 [https://wangdw.xyz/qianniu/](https://wangdw.xyz/qianniu/)。没有口令。
 
 正文按章分成十一页，顺序是：开篇、种类、一日、图集、自家拍、栽培、名字、诗文、朝颜、种子、出处。每章一个地址。页底有上一章、下一章和「第几章 / 11」。在正文上左右滑动也会翻章。图集和自家拍在那一页里面左右滑动换照片，不因此翻到下一章。
 
-本地在仓库根目录执行 `python3 -m http.server`，打开 `/life/essays/qianniu/`。
+本地在仓库根目录执行 `python3 -m http.server`，打开 `/qianniu/`。
 
 ## 自家拍
 
