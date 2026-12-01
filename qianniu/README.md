@@ -8,7 +8,7 @@
 
 ## 自家拍
 
-`zijia.html` 里的四张是园主在自家阳台拍的，文件在 `images/home/`。这一章不写种名和品种名，也没有用 Wikimedia 的图冒充。
+`zijia.html` 里的四张是园主在自家阳台拍的，文件在 `images/home/`。这一章不鉴定种。两张用了园主自己给出的品种名（淡黄曜丸咲、红千鸟），不是这一页做的鉴定；其余只写看见的样子。没有用 Wikimedia 的图冒充。
 
 以后再加照片：把 JPEG 放进 `images/home/`，在 `zijia.html` 的 `.gallery__track` 里按现有 `figure.slide` 再贴一块，写上短说明和「园主摄于自家阳台」。张数和圆点按这块图计算。不要把其他章节的图放进来。
 
