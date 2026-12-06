@@ -1,0 +1,121 @@
+{
+ "week": "2026-12-07",
+ "issue": 6,
+ "items": [
+  {
+   "src": "THE ECONOMIST",
+   "line": "产业／地缘",
+   "date": "2026-12-05",
+   "page": "封面",
+   "title": "中国制造占掉全球三分之一：剩下的人怎么接招",
+   "url": "https://freemagazines.top/the-economist-uk-edition-december-5th-11th-2026",
+   "zh": "十年关税战没拦住中国产线。本期口径：中国占全球制造业增加值约三分之一，美国以 15% 居次；而中国人均 GDP 只有 1.5 万美元，约为美国的六分之一、也就在世界平均线上下，却同时握有前沿创新公司和低工资集群——整条价值链都能打，这是当年英国、美国称霸时都没有过的形态。军事含义写在明面上：全球五分之四以上的人形机器人产自中国，11 月 30 日北京已对高性能「足式」机器人出口设许可；2025 年它曾用稀土磁体让美国部分产线短暂停摆，特朗普随后收手。社论给西方的答案是「以工业实力求和」：把机器人与供应链的友岸产能做起来，能打机器化战争，才不必真打。",
+   "rel": "你做区域产业与海工装备规划，这一期的口径要改：中国不是「成本洼地」而是「全链对手」，招商叙事应从承接转移改成补链卡位；稀土磁体、机器人这类「低值但卡脖子」的环节该进地方产业安全清单。"
+  },
+  {
+   "src": "THE SPECTATOR",
+   "line": "AI／政策",
+   "date": "2026-12-05",
+   "page": "p.13",
+   "title": "英国要不要自己造大模型：300 亿英镑的赌注，和 14 倍的资本差",
+   "url": "https://freemagazines.top/the-spectator-december-5-2026",
+   "zh": "本期长文算英国 AI 的账。主张自研的一方说，依赖美国模型等于交出经济主权：「假设美国把 Anthropic 和 OpenAI 国有化了，那是不是等于国有化了世界经济？」前 Meta 大模型研究者 Taylor 认为拥有本国模型是「存在性问题」，短期穷一点换自主可控也值。反方只看两个数：今年三季度美国风投 980 亿美元，英国 52 亿英镑——经济体量差 8 倍，资本差 14 倍；算力也不够。前唐宁街数据科学顾问 Warner 的判断最直白：花 250 到 300 亿英镑建前沿模型，「大概是个好主意，但他们做不到」。",
+   "rel": "你写产业规划常遇到「要不要自己搞」的题。这期的算法可以照搬：不看口号，先量资本池与算力两个硬约束，再算「被断供后的替代成本」。给地方讲 AI 布局，摆 980 亿对 52 亿这种量级差，比讲愿景有用。"
+  },
+  {
+   "src": "TIME",
+   "line": "能源／气候",
+   "date": "2026-12-04",
+   "page": "Leadership Report",
+   "title": "美国许可改革落地：电网十年少建九成，气候账要等十年才算得清",
+   "url": "https://time.com/article/2026/12/04/baaja-permitting-reform-climate-change/",
+   "zh": "《两党可负担与就业法》（BAAJA）在众议院过关、特朗普签字，重写了联邦重大基础设施的许可流程。推动者、参议员 Whitehouse 称它是「处理气候危机的前提」，随即补一句「但不够」——真正难打的是取消「污染者免费」的商业模式。文章不站队：减排预测从「大幅下降」到「几乎没动」都有，赌的是新规则下哪些项目算得过账。硬数据在电网：2013 年美国新建约 4000 英里高压输电线路，2024 年只有 322 英里（Grid Strategies）；一条跨州线路要过多个机构，发完许可还得挨官司。",
+   "rel": "你做能源与港口规划，这套「许可—并网—诉讼」的时序就是项目的真实工期。可研里把许可周期单列成风险项，别塞进「前期工作」；地方想接产业转移，先看自己电网的余量与并网排队。"
+  },
+  {
+   "src": "TIME",
+   "line": "地缘／中东",
+   "date": "2026-12-06",
+   "page": "World",
+   "title": "以色列：前总参谋长宣布组阁成功，内塔尼亚胡时代进入倒计时",
+   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/",
+   "zh": "中右翼 Yashar 党领袖、前军方总参谋长 Eisenkot（66 岁）周日在授权到期前不到三小时通知总统赫尔佐格：政府已组成。方案是少数派政府——跨左右翼拼盘，靠议会外的阿拉伯政党支持过门槛，还须过议会信任投票。卡住他的是极端正统派联合托拉犹太教党，谈崩在入盟条件上，他选择不再等。这是大选无果后第一次真正逼近换人。",
+   "rel": "中东变量直接压在你跟踪的能源与航运上。若换人成功，海湾—地中海一线的安全预期要重新定价；写风险时把「以色列内阁稳定性」和「霍尔木兹通行」并列，别只盯伊朗。"
+  },
+  {
+   "src": "TIME",
+   "line": "AI／治理",
+   "date": "2026-12-04",
+   "page": "Politics",
+   "title": "黄仁勋听证会：两党都不买账，国会调查才刚开始",
+   "url": "https://time.com/article/2026/12/04/jensen-huang-hearing-democrats-republicans/",
+   "zh": "12 月 3 日参议院银行委员会听证。主席 Tim Scott 开场就递话：「无罪者最好的辩护就是说实话，回答问题前想清楚。」议员追问两件事：英伟达芯片如何被中国实体转用，以及他与被指为中方资产的技术高管 Alice Huang 的关系——其公司 Megaspeed 被怀疑把受限 AI 芯片送往中国。他 11 月 12 日辞去英伟达职务，五天后董事会推翻决定让他回来，内部调查却才刚开始。民主党明年接手两院：Jeffries 说「黄还会再来」，Schumer 说「这只是开始」；商务部长 Lutnick 本月稍晚也要作证。",
+   "rel": "你写 AI 产业分析，这是「治理风险变成经营风险」的样本：出口管制、国会听证、董事会独立性三件事已经绑在一张表上。给企业做合规或招商评估，把「关键人风险」单列，老话但常被漏。"
+  },
+  {
+   "src": "THE NEW YORKER",
+   "line": "写作／改编",
+   "date": "2026-12-14",
+   "page": "Culture",
+   "title": "把《达洛维夫人》搬到拉各斯：一次改编的教科书",
+   "url": "https://www.newyorker.com/magazine/2026/12/14/transplanting-mrs-dalloway-to-nigeria",
+   "zh": "伍尔夫在克拉丽莎望进哈查兹书店橱窗时，塞了一本《尼日利亚大猎物狩猎》（Big Game Shooting in Nigeria）——学界多认为书名是她编的，用一个细节把帝国做成小说的远景。尼日利亚双胞胎导演 Arie 与 Chuko Esiri 的新片《Clarissa》把整本书搬到拉各斯的上层街区 Ikoyi：克拉丽莎（Sophie Okonedo 饰）出门买花、叫裁缝改晚礼服、对搭篷的工人客气而不耐烦——和伦敦那位一样被祖荫托着。服装用拉各斯品牌 Maki Oh 重做约鲁巴织物；花园外一栋在建公寓楼压过来，那就是这部片子的「帝国」。",
+   "rel": "这是移植不是翻译：换掉地理，保留阶层结构和「一天」的时长，主题自己会长出来。你改《十八里铺》的场面调度可以借这一手——先定这一天的社会结构，再决定场景放哪儿。"
+  },
+  {
+   "src": "WIRED",
+   "line": "写作／AI",
+   "date": "2027-01",
+   "page": "访谈",
+   "title": "吉布森：AI 不该碰艺术；靠它大量写作的人，我不确定还叫不叫作家",
+   "url": "https://freemagazines.top/wired-usa-january-february-2027",
+   "zh": "《神经漫游者》1984 年出版，Apple TV 一月上十集改编。吉布森在访谈里说，他写的 Wintermute 和今天的大模型「完全不是一回事」，那更像「一个笨的人工智能」。界线很清楚：AI 有用途，但不该用到艺术上，「否则我们会失去生产更多艺术的能力」；对靠 AI 大量产出的人，「我不太确定还会不会把他叫作家——那是另一种东西」。他还说，没想到读者会把书里反派的做派当成榜样，「我以为那些人才是人类的坏消息」。",
+   "rel": "这条对着你手上的小说：AI 可以做检索、校对、查年表，不能代笔；真用了，就把人写的部分标出来。你写《十八里铺》那种靠细节和语感撑起来的活，正属于他说的不该交出去的那块。"
+  }
+ ],
+ "downloads": [
+  {
+   "name": "The Economist",
+   "sub": "UK Edition · 5th–11th December, 2026",
+   "url": "https://freemagazines.top/the-economist-uk-edition-december-5th-11th-2026",
+   "size": "PDF · 70.8 MB · 84 页",
+   "isnew": true
+  },
+  {
+   "name": "The Spectator",
+   "sub": "December 5, 2026",
+   "url": "https://freemagazines.top/the-spectator-december-5-2026",
+   "size": "PDF · 6.2 MB · 64 页",
+   "isnew": true
+  },
+  {
+   "name": "Wired",
+   "sub": "USA · January/February 2027",
+   "url": "https://freemagazines.top/wired-usa-january-february-2027",
+   "size": "PDF · 21.6 MB · 92 页",
+   "isnew": true
+  },
+  {
+   "name": "Newsweek",
+   "sub": "USA · December 4/11, 2026（未上新）",
+   "url": "https://freemagazines.top/newsweek-usa-december-4-11-2026",
+   "size": "PDF · 22.3 MB · 60 页",
+   "isnew": false
+  },
+  {
+   "name": "Bloomberg Businessweek",
+   "sub": "USA · December 2026（未上新）",
+   "url": "https://freemagazines.top/bloomberg-businessweek-usa-december-2026",
+   "size": "PDF · 302.6 MB · 108 页",
+   "isnew": false
+  },
+  {
+   "name": "The New Yorker",
+   "sub": "November 30 & December 7, 2026（未上新）",
+   "url": "https://freemagazines.top/the-new-yorker-november-30-december-7-2026",
+   "size": "PDF · 12.9 MB · 90 页",
+   "isnew": false
+  }
+ ],
+ "note": "本期 Economist、Spectator、Wired 到新刊；Newsweek、Bloomberg、New Yorker 站点未上新（仍是 12/4、12 月号、11/30–12/7）。要目以当期 PDF 为主（Economist 为扫描版，按版面目视核对），TIME、New Yorker、Wired 的网文走官网 RSS。整本 PDF 在本机 ~/Desktop/期刊/——2026-12 与 2026-11 两个目录，每刊只留最近两期。"
+}
