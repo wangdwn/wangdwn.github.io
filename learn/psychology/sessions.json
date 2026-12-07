@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "title": "心理学馆",
   "template": [
     "小故事",
@@ -8,10 +8,10 @@
     "当代回响"
   ],
   "today": {
-    "date": "2026-11-30",
-    "text": "已经花出去的，不必再靠「继续」才能值回来——真正要问的，是从这一刻起，怎样更好。",
-    "href": "piece-12-sunkcost.html",
-    "source": "《再坐一会儿》"
+    "date": "2026-12-07",
+    "text": "还开着的那一页，会自己跟着走——先给它一个搁下的位置，人才能真正离开座位。",
+    "href": "piece-13-zeigarnik.html",
+    "source": "《还开着的那一页》"
   },
   "pieces": [
     {
@@ -219,6 +219,23 @@
         "Daniel Kahneman",
         "Amos Tversky",
         "Richard Thaler"
+      ],
+      "mins": 8
+    },
+    {
+      "id": "piece-13-zeigarnik",
+      "file": "piece-13-zeigarnik.html",
+      "title": "还开着的那一页",
+      "section": "生活里的心理",
+      "tags": [
+        "未完成",
+        "记忆"
+      ],
+      "desc": "邮件写到一半、剧看到一半、文档还摊着——不是你放不下，是没做完的事，常常还占着心里一页。",
+      "theory": "Bluma Zeigarnik 蔡加尼克效应；Kurt Lewin 紧张系统轻触；效应视情境，不作无条件定律",
+      "figures": [
+        "Bluma Zeigarnik",
+        "Kurt Lewin"
       ],
       "mins": 8
     }
