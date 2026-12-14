@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "title": "心理学馆",
   "template": [
     "小故事",
@@ -8,10 +8,10 @@
     "当代回响"
   ],
   "today": {
-    "date": "2026-12-07",
-    "text": "还开着的那一页，会自己跟着走——先给它一个搁下的位置，人才能真正离开座位。",
-    "href": "piece-13-zeigarnik.html",
-    "source": "《还开着的那一页》"
+    "date": "2026-12-14",
+    "text": "选项翻到第三页还没定，未必是挑不出好的——先给自己一个「够用」的标准，再让其余的退开。",
+    "href": "piece-14-choice.html",
+    "source": "《菜单翻到第三页》"
   },
   "pieces": [
     {
@@ -236,6 +236,25 @@
       "figures": [
         "Bluma Zeigarnik",
         "Kurt Lewin"
+      ],
+      "mins": 8
+    },
+    {
+      "id": "piece-14-choice",
+      "file": "piece-14-choice.html",
+      "title": "菜单翻到第三页",
+      "section": "生活里的心理",
+      "tags": [
+        "选择",
+        "决策"
+      ],
+      "desc": "外卖翻了二十分钟还没定、台灯收藏了十几款一款没买——不是你不会挑，是选项一多，比较本身就更占地方。",
+      "theory": "Sheena Iyengar & Mark Lepper 选择过载；Barry Schwartz 选择悖论轻触；Herbert Simon 满意即可轻触；效应视情境，不作无条件定律",
+      "figures": [
+        "Sheena Iyengar",
+        "Mark Lepper",
+        "Barry Schwartz",
+        "Herbert Simon"
       ],
       "mins": 8
     }
