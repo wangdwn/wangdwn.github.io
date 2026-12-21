@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "title": "心理学馆",
   "template": [
     "小故事",
@@ -8,10 +8,10 @@
     "当代回响"
   ],
   "today": {
-    "date": "2026-12-14",
-    "text": "选项翻到第三页还没定，未必是挑不出好的——先给自己一个「够用」的标准，再让其余的退开。",
-    "href": "piece-14-choice.html",
-    "source": "《菜单翻到第三页》"
+    "date": "2026-12-21",
+    "text": "估「两小时够了」之前，先问一句：上一次类似的事，实际花了多久。",
+    "href": "piece-15-planning.html",
+    "source": "《说好的两小时》"
   },
   "pieces": [
     {
@@ -255,6 +255,26 @@
         "Mark Lepper",
         "Barry Schwartz",
         "Herbert Simon"
+      ],
+      "mins": 8
+    },
+    {
+      "id": "piece-15-planning",
+      "file": "piece-15-planning.html",
+      "title": "说好的两小时",
+      "section": "生活里的心理",
+      "tags": [
+        "时间估计",
+        "决策"
+      ],
+      "desc": "开工前估「两小时够了」，夜里还在改——不是这次特别不顺，是人估自己的事，常常只按顺利的那条路来算。",
+      "theory": "Daniel Kahneman & Amos Tversky 计划谬误；内部视角与外部视角；Roger Buehler、Dale Griffin & Michael Ross 后续研究轻触；不作无条件定律",
+      "figures": [
+        "Daniel Kahneman",
+        "Amos Tversky",
+        "Roger Buehler",
+        "Dale Griffin",
+        "Michael Ross"
       ],
       "mins": 8
     }
