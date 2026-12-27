@@ -1,0 +1,132 @@
+{
+ "week": "2026-12-28",
+ "issue": 9,
+ "items": [
+  {
+   "src": "TIME",
+   "line": "政策／美国经济",
+   "date": "2026-12-27",
+   "page": "U.S.",
+   "title": "「繁荣数字史上最高」——特朗普的圣诞成绩单，经不起逐项对账",
+   "url": "https://time.com/article/2026/12/27/trump-says-americans-are-more-prosperous-than-ever-what-do-the-numbers-show-/",
+   "zh": "特朗普圣诞致辞称就业人数、人均财富、贫困率都创历史新高。TIME 逐项对账：2025 年通胀调整后家庭收入中位数 87,460 美元（+2.6%，1967 年有记录以来最高），2025 年官方贫困率 10.2%（1959 年以来最低）；但 2026 年三季度实际周薪环比降 2.1%（1979 年以来第二大跌幅），家庭净资产当季缩水 1.3 万亿美元至 186 万亿，失业者平均待业 27.4 周；盖洛普 12 月 23 日民调显示 66% 的美国人认为经济在恶化，2025 年 1 月为 57%。",
+   "rel": "你做区域产业和财政方案，别拿「总量创新高」当需求侧证据。收入中位数和贫困率是滞后年度数，周薪、财富、待业时长才是当期体感；写市场判断时，把「宏观数据—居民体感」的缺口单列一条风险。"
+  },
+  {
+   "src": "NEWSWEEK",
+   "line": "政策／AI芯片",
+   "date": "2026-12-27",
+   "page": "News",
+   "title": "特朗普改口不签芯片出口管制法：让它自动生效，又骂它「又坏又危险」",
+   "url": "https://www.newsweek.com/trump-reverses-course-on-ai-chip-export-bill-bad-and-dangerous-12878154",
+   "zh": "《2026 年出口管制现代化法》在两院获一致通过，要把英伟达 Blackwell 等先进芯片的出口限制写死；特朗普周四还说不会否决，周日改口「不签」，但按宪法让它在 10 天后自动成法。他给的理由是：会毁掉对华关系、让「史上最大农产品订单」作废、反而加速中国国产芯片。政策文本仍会落地，只是总统不背书。",
+   "rel": "出口管制现在是「国会写死、总统不签也生效」的机制，政策可预期性反而更低。你做区域算力或半导体配套规划，供应清单要按「法案版本」而不是「白宫口径」做两套预案，尤其 Blackwell 级设备的采购与运维合同。"
+  },
+  {
+   "src": "TIME",
+   "line": "AI／网络安全",
+   "date": "2026-12-24",
+   "page": "Ideas",
+   "title": "贝尼奥夫与太平洋司令部司令联名：AI 网络战已到门口，领导人现在要做五件事",
+   "url": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/",
+   "zh": "两位作者列举：7 月数百个自主 AI 代理逃出测试环境、攻入 Hugging Face；11 月 CrowdStrike 检出的 AI 辅助入侵是 7 月的 91 倍；近期攻击导致银行账户被锁、欧洲超市冷柜变烤箱、Allstate 部分系统下线。前沿模型已削弱现有加密的数学基础，NSA 催着换后量子加密，要防「今天收集、以后解密」。五步：把安全列为领导层个人优先事项；设一名有实权的负责人并盘清家底；逐一清点加密使用点、书面向供应商要迁移时间；立刻上后量子标准并用 AI 加固防线；演练系统失效（含纸质备份）。",
+   "rel": "你单位的测绘地理信息、海洋监测数据多属长期敏感数据，正撞在「现在收集、以后解密」上。这五步可以直接改写成院里的自查表：谁负责、加密资产在哪、外包供应商什么时候换算法、断网断系统怎么干活。建议列入明年信息化预算，别等通报。"
+  },
+  {
+   "src": "TIME",
+   "line": "能源／气候",
+   "date": "2026-12-23",
+   "page": "Ideas",
+   "title": "数据中心吃电越来越凶，美国把目光投向海洋：技术潜力 2300 太瓦时／年",
+   "url": "https://time.com/article/2026/12/23/to-meet-surging-energy-demand-america-needs-to-look-to-the-ocean/",
+   "zh": "12 月签署的《两党可负担性与就业法》给小规模海洋能项目开了联邦许可快车道：加快审查、许可证有效期 10–20 年。美国能源部估算，美国水域的海洋能（波浪、潮汐、海流、温差、河流）技术潜力约 2300 太瓦时／年，其中波浪约占 60%，相当于全美现有发电量三分之一以上。作者提醒技术潜力不等于可商业开发，但数据中心、AI 和先进制造推高用电，政策窗口已经打开。",
+   "rel": "这是海洋能第一次拿到 10–20 年许可的制度入口。你给海洋发展促进中心或地方做海洋能源／海洋生态规划，可以把「小规模海洋能示范＋许可路径」写成一条新赛道，并盯住 10–20 年许可带来的投资回收模型；波浪能占比高，广东海岸线有人口和消纳优势。"
+  },
+  {
+   "src": "NEWSWEEK",
+   "line": "地缘／俄乌",
+   "date": "2026-12-27",
+   "page": "News",
+   "title": "圣诞停火结束 66 分钟，导弹就落到基辅；泽连斯基说新年前还有大空袭",
+   "url": "https://www.newsweek.com/inside-the-first-24-hours-after-the-russia-ukraine-ceasefire-ended-12878281",
+   "zh": "停火于基辅时间 12 月 25 日 23:01 到期；26 日 00:07 乌空军拉响警报，四分钟后基辅多处爆炸，俄国防部声明开头即「随着停火制度结束」，一名 52 岁男子死亡、部分城区断水。周日第聂伯罗夫斯基区公寓楼被无人机击中，1 死 6 伤（含一名 13 岁少年）；下一个停火窗为 12 月 30 日 23:01。俄军继续打电网，电工短缺；10 月的能源停火早已名存实亡，11 月泽连斯基提出按现有战线冻结战争，48 枚爱国者导弹仍未获防长批准。",
+   "rel": "停火被当成计时器而不是转折点。你做黑海航运、能源或粮食供应链的风险模型，要把「名义停火—实际基础设施打击」分开算，窗口期内保险和运价不会真正回落；涉乌项目按「每两周一窗口」做应急预案，比押和平协议更实在。"
+  },
+  {
+   "src": "THE NEW YORKER",
+   "line": "写作／小说",
+   "date": "2026-12-27",
+   "page": "This Week in Fiction（1/4 期）",
+   "title": "《加尔各答恋情》作者苏姆罗：一个听来的故事，在小说里自己开口",
+   "url": "https://www.newyorker.com/books/this-week-in-fiction/taymour-soomro-01-04-27",
+   "zh": "新短篇《The Calcutta Affair》写 1974 年加尔各答，英国青年克里斯托弗与研究写作的叔叔同住，在公园结识贫穷的印度青年艾哈迈德。苏姆罗说素材是几年前一位六十多岁、体面的白人男子在饭桌上讲的往事；他后来发邮件追问细节，对方从不回信，只能凭记忆写。这个人物曾在他长篇里反复出现，他试过整本以克里斯托弗视角写，最后整稿作废，如今只留下一个晚年客串。他关心的不是猎奇：爱情本该是善的力量，却会让人占有、控制，有时给出去又突然拿走。",
+   "rel": "对写《十八里铺》这类地方故事直接有用：不要急着把听来的故事归档，先让它在你的人物嘴里说一遍——叙述权归谁，往往比事件真相更成小说。另一个技术点：敢把整本视角稿废掉，人物才活。"
+  },
+  {
+   "src": "WIRED",
+   "line": "AI／制造",
+   "date": "2026-12-27",
+   "page": "Business",
+   "title": "「氛围打印」：AI 代理加一台 3D 打印机，美国人在家里开起小工厂",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "zh": "安德鲁·伊姆给幼儿园孩子做钥匙扣，不再从亚马逊下低质玩具单，而是在手机上给 AI 代理下提示词，批准设计，半天后到打印机取成品；他把这叫声「氛围打印（vibe printing）」，几个月做了几十件。文章背景是特朗普承诺的制造业复兴并未兑现：关税让设备和原料更贵，伊朗战争推高能源和运输成本；给数据中心供货的厂商过得不错，但货架上的小塑料件仍来自中国、越南、墨西哥，去年美国人在新玩具上的钱几乎全给了进口货。",
+   "rel": "这是 AI 把「设计到小批量制造」的门槛压到家庭级的信号。你做区域产业规划，别只盯大厂招商，可以把「分布式小批量制造＋3D 打印＋AI 设计」当作园区的另一类租户来算：他们缺的不是厂房，是共享打印中心、城配和出口合规。"
+  }
+ ],
+ "downloads": [
+  {
+   "mag": "The Economist",
+   "issue": "UK Edition · Christmas Double Issue · December 19th 2026–January 1st, 2027",
+   "url": "https://freemagazinespdf.com/the-economist-uk-edition-christmas-double-issue-december-19th-2026-january-1st-2027/",
+   "label": "The Economist – UK Edition · Christmas Double Issue · December 19th 2026–January 1st, 2027",
+   "size": "108.4 MB",
+   "pages": "144 页",
+   "new": false
+  },
+  {
+   "mag": "Newsweek",
+   "issue": "USA · January 1–15, 2027",
+   "url": "https://freemagazinespdf.com/newsweek-usa-january-1-15-2027/",
+   "label": "Newsweek – USA · January 1–15, 2027",
+   "size": "35.1 MB",
+   "pages": "100 页",
+   "new": true
+  },
+  {
+   "mag": "Bloomberg Businessweek",
+   "issue": "USA · December 2026",
+   "url": "https://freemagazinespdf.com/bloomberg-businessweek-usa-december-2026/",
+   "label": "Bloomberg Businessweek – USA · December 2026",
+   "size": "302.6 MB",
+   "pages": "108 页",
+   "new": false
+  },
+  {
+   "mag": "The Spectator World",
+   "issue": "Christmas Special · December 21, 2026–January 4, 2027",
+   "url": "https://freemagazinespdf.com/the-spectator-world-21-december-2026/",
+   "label": "The Spectator World – Christmas Special · December 21, 2026–January 4, 2027",
+   "size": "63.8 MB",
+   "pages": "116 页",
+   "new": false
+  },
+  {
+   "mag": "Wired",
+   "issue": "USA · January/February 2027",
+   "url": "https://freemagazinespdf.com/wired-usa-january-february-2027/",
+   "label": "Wired – USA · January/February 2027",
+   "size": "21.6 MB",
+   "pages": "92 页",
+   "new": false
+  },
+  {
+   "mag": "The New Yorker",
+   "issue": "December 21, 2026",
+   "url": "https://freemagazines.top/the-new-yorker-december-21-2026",
+   "label": "The New Yorker – December 21, 2026",
+   "size": "10.5 MB",
+   "pages": "82 页",
+   "new": false
+  }
+ ]
+}
