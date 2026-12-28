@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "title": "心理学馆",
   "template": [
     "小故事",
@@ -8,10 +8,10 @@
     "当代回响"
   ],
   "today": {
-    "date": "2026-12-21",
-    "text": "估「两小时够了」之前，先问一句：上一次类似的事，实际花了多久。",
-    "href": "piece-15-planning.html",
-    "source": "《说好的两小时》"
+    "date": "2026-12-28",
+    "text": "给人贴性格标签之前，先替对方补一句：他此刻可能正碰上什么处境。",
+    "href": "piece-16-attribution.html",
+    "source": "《他迟到，我堵车》"
   },
   "pieces": [
     {
@@ -275,6 +275,25 @@
         "Roger Buehler",
         "Dale Griffin",
         "Michael Ross"
+      ],
+      "mins": 8
+    },
+    {
+      "id": "piece-16-attribution",
+      "file": "piece-16-attribution.html",
+      "title": "他迟到，我堵车",
+      "section": "生活里的心理",
+      "tags": [
+        "人际判断",
+        "归因"
+      ],
+      "desc": "别人迟到或回话简短，心里先想到「这人不靠谱」；轮到自己，第一反应却是「今天事赶事」——是视线把对方的处境退成了空白。",
+      "theory": "Lee Ross 基本归因错误；Fritz Heider 归因理论轻触；Edward Jones & Richard Nisbett 行动者—观察者差异轻触；效应视文化与情境，不作无条件定律",
+      "figures": [
+        "Lee Ross",
+        "Fritz Heider",
+        "Edward Jones",
+        "Richard Nisbett"
       ],
       "mins": 8
     }
