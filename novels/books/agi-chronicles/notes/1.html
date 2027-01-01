@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noarchive,nocache"><title>第1章 Transformed · 读书笔记</title><style>
+:root{--ink:#1a1a1a;--paper:#f7f4ee;--muted:#8a8378;--line:#ddd6c9}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+body{font:18px/2.05 "Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,serif;padding:0 20px}
+.wrap{max-width:720px;margin:0 auto;padding:44px 0 90px}
+h1.ch{font-size:24px;font-weight:600;letter-spacing:.06em;margin:0 0 6px;text-align:center}
+.sub{text-align:center;color:var(--muted);font-size:12.5px;letter-spacing:.2em;margin-bottom:38px}
+h2{font-size:17px;margin:2.2em 0 1em;letter-spacing:.06em;font-weight:600}
+h2 a{color:inherit;text-decoration:none}
+.tag{font-size:12px;color:#8a8378;letter-spacing:.1em}
+.foot{margin-top:60px;text-align:center;color:var(--muted);font-size:12px;letter-spacing:.2em}
+#gate{position:fixed;inset:0;z-index:99;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:24px}
+#gate .gate-box{max-width:340px;width:100%;text-align:center;font-family:-apple-system,"PingFang SC",sans-serif}
+#gate .gate-title{font-size:22px;letter-spacing:.2em;margin-bottom:8px}
+#gate .gate-sub{font-size:12.5px;color:var(--muted);margin-bottom:22px}
+#pw{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:15px;text-align:center;outline:none}
+#go{margin-top:12px;width:100%;padding:11px;border:0;border-radius:8px;background:#1a1a1a;color:#fff;font-size:14px;cursor:pointer}
+#err{color:#a33;font-size:12px;height:18px;margin-top:8px}
+@media print{body{display:none!important}}
+</style><div class="wrap" id="content" style="display:none"><h1 class="ch">第1章　Transformed</h1><div class="sub">The AGI Chronicles, Ch.1 · 读书笔记</div>
+<h2>一句话主旨</h2>
+<p>2017 年夏天，苏茨克维从谷歌那篇《Attention Is All You Need》里认出通向 AGI 的真突破，把"爬山"的任务交给当时最年轻、最没底气的拉德福德；后者不仅拿到远超预期的分数，还撞见模型会做没专门训练过的事——更大的 GPT 由此上路。</p>
+<h2>关键术语</h2>
+<p><strong>transformer</strong>（书中直接用英文）：不再逐词爬过文本，而是一次读取整个序列、让每个词都能"看见"其余所有词的架构。论文标题是对披头士《All You Need Is Love》的走样引用。</p>
+<p><strong>attention</strong>（注意力）：让序列中每个词去搜索其他词与它的相关性和含义的机制；本书说，若它成立，过去为处理长文本而搭的那套复杂机械可以全部丢掉。</p>
+<p><strong>hill-climbing</strong>（爬山）：找到有希望的新方法后反复微调变量、重复实验，一比一看好坏；苏茨克维视为突破僵局的唯一办法——"在深度学习里，山丘就是希望"。</p>
+<p><strong>GPT</strong>（generative pretrained transformer，生成式预训练 transformer）：生成式＝能造新文本；预训练＝先训练一轮、再针对具体任务微调；论文里只叫 "Finetuned Transformer LM"，后来才被称作 GPT-1。</p>
+<p><strong>LAMBADA</strong>（Language Modeling Broadened to Account for Discourse Aspects）：评测长语境语言理解的测试集，由小说短段加"目标句"构成，猜目标句中被挖空的末词。</p>
+<p><strong>tokenizer</strong>（分词器）：把语料切成词单位（token）的程序；BookCorpus 被切成十亿多个 token。</p>
+<h2>要点与案例</h2>
+<p><strong>苏茨克维的来历与那场抢人。</strong>多伦多—辛顿门下—AlexNet（2012 年 ImageNet 夺冠）—与辛顿、克里热夫斯基办公司、4400 万美元卖给谷歌。2015 年奥尔特曼、马斯克来请，谷歌开出 600 万美元年薪挽留，最终 OpenAI 以首年 190 万美元加"全明星团队"承诺把人挖走，另招八位联合创始人。马斯克为此与拉里·佩奇多年的友谊受损。</p>
+<p><strong>马斯克为何恐惧。</strong>他 2012 年前后给 DeepMind 投 500 万美元，本意是"监视"；哈萨比斯早年做过以欺骗手段接管世界的游戏《Evil Genius》，马斯克认为那是真实欲望的投射；佩奇信"数字生命"，把担心人类灭绝的马斯克称作"物种主义者"。到 2014 年谷歌买下 DeepMind，他更不安。</p>
+<p><strong>transformer 解决的痛点。</strong>旧语言模型一次只看一个词，像"用吸管读书"，遇到"奖杯放不进手提箱，因为它太大了"就没法判断"它"指谁。</p>
+<p><strong>拉德福德的低谷。</strong>奥林学院退学、无学位，常年冒名顶替综合征；他的 Reddit 评论训练出的聊天机器人几乎写不出连贯句子，2016 年底演示给马斯克，得到一句"这是垃圾。它成不了"。他一度要辞职，被布罗克曼劝成休假一个月。</p>
+<p><strong>数字。</strong>LAMBADA：拉德福德一年来做出 15%、20%、25%；换成 transformer 架构一次得 45%；12 月下旬趁同事过节占满空闲 GPU，训出 GPT 后超过 50%。团队当时决定先不宣布，等做出更大的模型看性能是否站得住。</p>
+<p><strong>GPT 的怪处。</strong>有胡话、长文本差；对吸血鬼有古怪偏好（拉德福德估计 BookCorpus 言情类里约三分之一是吸血鬼色情，源于 2010 年代中期《暮光》、《Twilight》热潮）；但输出也有一种"萦绕不去的美感"，不像程序、更像嗑药的诗人。</p>
+<p><strong>理论底色。</strong>苏茨克维信奉柯尔莫哥洛夫式的压缩观：越能压缩的东西结构越多、含义越多，随机噪声则完全不可压缩。若此说成立，把人类知识压缩进神经网络，反向就能像照谱弹琴一样生成智能。</p>
+<h2>留给胜哥的三个问题</h2>
+<p><strong>一、"总有人会做，不如我们先做"能不能自证？</strong>奥尔特曼在 2015 年邮件里写：阻止人类开发 AI 几乎肯定不可能，"如果终究要发生，那似乎最好由谷歌以外的某个人来做第一个"。可本章同时写明了谷歌如何以 600 万年薪挽留、OpenAI 如何加价到 190 万加承诺抢人。如果抢先者的动机是"别人也会做"，那这场竞速本身是不是把时间表提前了？</p>
+<p><strong>二、"没训练过却会做"要多少证据才算数？</strong>拉德福德看到 GPT 能判断情感、能判断语法，心想"这是个用随机同人小说训练出来的模型，它凭什么能回答维基百科页面的问题？"。但本章给的仍是轶事观察，没有对照测试。要让这种"意外能力"成为"理解"的证据，至少需要排除什么？</p>
+<p><strong>三、爬山会不会把人骗了？</strong>本章说爬山就是反复微调、一比一看好坏，最终"看出这个方法到底好不好"。可 45% 这一跳是单点结果，而他们自己也不敢立刻宣布，要先训更大的模型看性能是否站得住。如果增益来自评测泄漏或数据巧合，这条方法论有哪道防线？</p>
+<div class="foot">读书笔记 · 王胜／秦叔 · 逐章随读随记</div></div><script>(function(){var K="ODIwNTE3";var gate=document.getElementById("gate"),content=document.getElementById("content");function show(){if(gate)gate.style.display="none";if(content)content.style.display="block";}try{if(sessionStorage.getItem("shibali_ok")==="1"){show();}}catch(e){}var btn=document.getElementById("go"),inp=document.getElementById("pw"),err=document.getElementById("err");function ok(v){try{return btoa(v)===K}catch(e){return false}}function u(){var v=(inp.value||"").trim();if(!v){err.textContent="请输入口令";return}if(ok(v)){try{sessionStorage.setItem("shibali_ok","1")}catch(e){}show()}else{err.textContent="口令不对";inp.value="";inp.focus()}}btn.addEventListener("click",u);inp.addEventListener("keydown",function(e){if(e.key==="Enter")u()});setTimeout(function(){inp.focus()},200)})();</script></body></html>
