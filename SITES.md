@@ -133,6 +133,7 @@
 | 极简 Markdown 编辑器 | 知识飞轮写作工具 | [md-viewer](https://wangdw.xyz/md-viewer/) |
 | 命理实验室 | 填生日→白话读懂→对照原典；八字／铁板／检索／轻量合盘；Pages 已开；robots 仍 Disallow | [mingli-lab](https://wangdw.xyz/mingli-lab/) |
 | 设计系统 | 同时出现在顶栏；目录卡片在本栏 | [design-system](https://wangdw.xyz/design-system/) |
+| 本地工作台 | 浏览器轻量版；智能对话 / 数据分析 / 成果库；仅示例数据 | [flywheel/workbench](https://wangdw.xyz/flywheel/workbench/) |
 
 ---
 

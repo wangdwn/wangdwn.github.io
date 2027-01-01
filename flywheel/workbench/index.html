@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'self'">
+<title>本地工作台 · 轻量版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo">台</div>
+      <div>
+        <div class="brand-name">本地工作台</div>
+        <div class="brand-sub">轻量版 · 浏览器内运行</div>
+      </div>
+    </div>
+    <a class="back-link" href="/flywheel.html">← 返回飞轮</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">模块</button>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div class="foot-title">本机状态</div>
+      <div id="model-pill" class="pill off">模型：未连接</div>
+      <div class="foot-line" id="listen-line">运行：浏览器本地</div>
+      <div class="foot-line" id="lib-line">成果库：0 份</div>
+      <div class="foot-note">示例数据和成果只留在这台浏览器里，不会上传。</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="view" id="view-chat" hidden>
+      <div class="panel ops">
+        <h2>智能对话</h2>
+        <p class="hint">这是网页轻量版。页面不会调用网上模型，也不会把你输入的内容发到外部接口。没有本机模型时显示未连接。</p>
+        <div id="chat-status" class="notice show">本机模型未连接。工作台不会改去调用网上接口。</div>
+        <label>本机接口类型</label>
+        <select id="model-kind" disabled>
+          <option value="ollama">Ollama（默认 http://127.0.0.1:11434）</option>
+          <option value="openai">本机 OpenAI 兼容接口（如 LM Studio）</option>
+        </select>
+        <label>本机接口地址</label>
+        <input id="model-endpoint" type="text" spellcheck="false" value="http://127.0.0.1:11434" readonly>
+        <label>模型</label>
+        <select id="model-name" disabled><option value="">自动选择</option></select>
+        <div class="row">
+          <button id="btn-model-save" class="btn" type="button">保存并检查</button>
+          <button id="btn-model-check" class="btn ghost" type="button">重新检查</button>
+        </div>
+        <label>从成果库选用</label>
+        <select id="chat-lib"><option value="">不引用成果</option></select>
+        <div id="chat-lib-preview" class="mini"></div>
+      </div>
+      <div class="panel result chat-panel">
+        <div class="result-head"><h2>对话</h2><button id="btn-chat-clear" class="btn ghost small" type="button">清空</button></div>
+        <div id="chat-log" class="chat-log"><div class="empty">还没有对话。</div></div>
+        <div class="composer">
+          <textarea id="chat-input" rows="3" placeholder="输入要问的内容"></textarea>
+          <div class="row end">
+            <button id="btn-chat-save" class="btn ghost" type="button" disabled>保存对话到成果库</button>
+            <button id="btn-chat-send" class="btn primary" type="button">发送</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-data" hidden>
+      <div class="panel ops">
+        <h2>数据分析</h2>
+        <p class="hint">使用示例表「示例_各区月度数据」。统计和图表都在本机浏览器里计算。</p>
+        <label>选择示例表格</label>
+        <select id="table-select"><option value="">请选择</option></select>
+        <label>或选择本机 CSV（只在浏览器里读取，不会上传）</label>
+        <input id="table-file" type="file" accept=".csv,.txt,text/csv">
+        <label>或从成果库选用带表格的成果</label>
+        <select id="data-lib"><option value="">不选用</option></select>
+        <div id="table-info" class="mini"></div>
+        <hr>
+        <label>分析方式</label>
+        <div class="seg">
+          <button class="seg-btn active" type="button" data-mode="stats">基本统计</button>
+          <button class="seg-btn" type="button" data-mode="compare">分组对比</button>
+        </div>
+        <div id="compare-opts" hidden>
+          <label>分组列</label>
+          <select id="group-col"></select>
+          <label>数值列</label>
+          <select id="value-col"></select>
+          <label>汇总方式</label>
+          <select id="agg">
+            <option value="sum">求和</option>
+            <option value="mean">平均</option>
+            <option value="count">计数</option>
+            <option value="min">最小</option>
+            <option value="max">最大</option>
+          </select>
+        </div>
+        <button id="btn-analyze" class="btn primary wide" type="button">开始分析</button>
+        <div id="data-msg" class="notice"></div>
+      </div>
+      <div class="panel result">
+        <div class="result-head"><h2>结果</h2></div>
+        <div id="data-preview"></div>
+        <div id="data-result"><div class="empty">选择表格后开始分析，结果显示在这里。</div></div>
+        <div id="save-box" class="save-box" hidden>
+          <h3>保存到成果库</h3>
+          <div class="grid2">
+            <div><label>成果名称</label><input id="save-name" type="text"></div>
+            <div><label>用途</label><input id="save-purpose" type="text" placeholder="例如：下次对比时引用"></div>
+          </div>
+          <button id="btn-save-analysis" class="btn primary" type="button">保存到成果库</button>
+          <span id="save-msg" class="mini inline"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-lib" hidden>
+      <div class="panel ops">
+        <h2>成果库</h2>
+        <p class="hint" id="lib-dir">保存在本机浏览器：localStorage。刷新后仍可读取。</p>
+        <input id="lib-search" type="text" placeholder="按名称、来源或用途查找">
+        <div id="lib-list" class="lib-list"></div>
+      </div>
+      <div class="panel result">
+        <div class="result-head"><h2>成果内容</h2></div>
+        <div id="lib-detail"><div class="empty">从左边选一份成果查看。</div></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-pending" hidden>
+      <div class="panel result full">
+        <h2 id="pending-title"></h2>
+        <div class="pending-box">
+          <div class="pending-tag">尚未接入</div>
+          <p>这个模块在轻量版里还没有做，这里只保留入口位置，没有功能。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card">
+    <h3>保存对话到成果库</h3>
+    <label>成果名称</label>
+    <input id="chat-save-name" type="text">
+    <label>用途</label>
+    <input id="chat-save-purpose" type="text">
+    <div class="row end">
+      <button id="btn-chat-save-cancel" class="btn ghost" type="button">取消</button>
+      <button id="btn-chat-save-ok" class="btn primary" type="button">保存</button>
+    </div>
+    <div id="chat-save-msg" class="mini"></div>
+  </div>
+</div>
+<script src="sample-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
